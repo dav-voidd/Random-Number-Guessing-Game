@@ -48,7 +48,7 @@ def stats():
     if wins+loses == 0:
         print("You have 0 games.")
     else:
-        print(f"Total Games: {wins+loses} \nYou have {wins} | {loses} Loses")
+        print(f"Total Games: {wins+loses} \nYou have {wins} Win(s) | {loses} Lose(s)")
 
 
 while True:
